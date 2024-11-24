@@ -6,7 +6,7 @@ Testene ligger i egen test solution kalt KartverketProsjekt.UnitTests.
 
 **AddForm_ShouldReturnView_WhenModelStateIsInvalid()**
 * Tester om AddForm()-metoden returnerer til AddForm-viewet i sin originale stand hvis tilstanden på modellen er ugyldig. 
-** Arrange: 
+- Arrange: 
 
 **AddForm_UnauthenticatedUser_RedirectsToLoginView()**
 
