@@ -5,6 +5,8 @@ Testene ligger i egen test solution kalt KartverketProsjekt.UnitTests.
 * For dette prosjektet er det bare blitt laget fem unittester for MapReportController for å vise konseptet rundt unittesting.
 
 **AddForm_ShouldReturnView_WhenModelStateIsInvalid()**
+* Tester om AddForm()-metoden returnerer til AddForm-viewet i sin originale stand hvis tilstanden på modellen er ugyldig. 
+** Arrange: 
 
 **AddForm_UnauthenticatedUser_RedirectsToLoginView()**
 
