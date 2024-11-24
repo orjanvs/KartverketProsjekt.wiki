@@ -22,7 +22,7 @@ Welcome to the KartverketProsjekt wiki!
 1. Fornavn.
 2. Etternavn.
 3. E-mail.
-4. Passord som inneholder minimum 12 tegn, et spesialtegn, minimum en stor og en liten bokstav og minimum ett tall.
+4. Passord som inneholder minimum 8 tegn, et spesialtegn, minimum en stor og en liten bokstav og minimum ett tall.
 
 ## Innloggingsside (Login):
 ### Her møter du en side hvor du kan logge inn:
