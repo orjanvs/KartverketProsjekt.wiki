@@ -1,6 +1,8 @@
-# Unit testing scenarier
+# Unittesting scenarier
 
-### Testene ligger i egen test solution kalt KartverketProsjekt.UnitTests
+Testene ligger i egen test solution kalt KartverketProsjekt.UnitTests. 
+* Strukturen baserer seg på en test-klasse for hver Controller.
+* For dette prosjektet er det bare blitt laget fem unittester for MapReportController for å vise konseptet rundt unittesting.
 
 **AddForm_ShouldReturnView_WhenModelStateIsInvalid()**
 
