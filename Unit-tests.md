@@ -11,9 +11,10 @@ Testene ligger i egen test solution kalt KartverketProsjekt.UnitTests.
      - Assert: Bruker Assert.IsType<ViewResult> for å sjekke at det metoden returnerer er av typen ViewResult, og etterpå verifiserer den om at repositorymetoden aldri ble kalt. 
 
 **AddForm_UnauthenticatedUser_RedirectsToLoginView()**
-     - Arrange: 
-     - Act:
-     - Assert:
+* Tester om AddForm()-metoden sender brukere uten autorisert tilgang til login-siden.
+     - Arrange: UserManager-mocken settes opp til å returnere null når den kalles med hvilket som helst ClaimPrincipal. En instans av viewmodellen settes også opp med nødvendig testdata for at ModelState skal være valid. 
+     - Act: Kaller AddForm()-metoden med viewmodell-instansen som parameter. 
+     - Assert: Sjekker at metoden returnerer noe av typen RedirectToActionResult, og sjekker at resultatet for Actionnavn er lik "Login" og Controllernavn er lik "Account". 
 
 **AddForm_ShouldRedirectToViewReport_WhenModelStateIsValidAndUserIsFound()**
      - Arrange: 
