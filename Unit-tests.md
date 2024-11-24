@@ -29,6 +29,7 @@ Testene ligger i egen test solution kalt KartverketProsjekt.UnitTests.
      - Assert: Sjekker at resultatet er av typen RedirectToActionResult og at actionnavnet er lik "ListForm". 
 
 **DeleteMapReport_ReturnsNotFoundResult_When_MapReportId_IsNotValid()**
+* Sjekker at DeleteMapReport()-metoden returner NotFoundResult hvis MapReportId er ikke gyldig. 
      - Arrange: Setter opp mocken av MapReportRepository til å returnere false om metoden kalles med hvilken som helst int verdi.
      - Act: Kaller DeleteMapReport()-metoden med 1 som parameter.
      - Assert: Sjekker at resultatet er av NotFoundObjectResult og at det er lik "Map report with ID 1 was not found or could not be deleted."
